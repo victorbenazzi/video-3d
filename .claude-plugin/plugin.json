@@ -1,0 +1,8 @@
+{
+  "name": "video-3d",
+  "version": "1.0.0",
+  "description": "Dirige e produz vídeos curtos em 3D com Blender por código: entrevista, roteiro, modelagem, animação, som e render.",
+  "author": { "name": "Victor Benazzi", "url": "https://github.com/victorbenazzi" },
+  "repository": "https://github.com/victorbenazzi/video-3d",
+  "keywords": ["blender", "3d", "video", "animacao", "mascote", "motion", "modal", "elevenlabs"]
+}

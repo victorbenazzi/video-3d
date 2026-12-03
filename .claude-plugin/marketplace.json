@@ -1,0 +1,12 @@
+{
+  "name": "video-3d",
+  "description": "Skill de vídeo 3D dirigido por código",
+  "owner": { "name": "Victor Benazzi", "url": "https://github.com/victorbenazzi" },
+  "plugins": [
+    {
+      "name": "video-3d",
+      "source": "./",
+      "description": "Dirige e produz vídeos curtos em 3D com Blender por código: entrevista, roteiro, modelagem, animação, som e render."
+    }
+  ]
+}
