@@ -81,12 +81,6 @@ Só com os três obrigatórios já sai um vídeo completo, com som.
 
 ## Instalação
 
-O repositório é privado: a conta do GitHub precisa ter acesso a ele. Se o `git` ainda não usa o seu login, rode uma vez:
-
-```bash
-gh auth login && gh auth setup-git
-```
-
 ### Como plugin do Claude Code (recomendado)
 
 ```bash
