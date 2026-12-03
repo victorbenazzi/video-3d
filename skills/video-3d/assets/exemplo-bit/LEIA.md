@@ -20,4 +20,4 @@ O que aprender nele:
 
 Correções que o vídeo recebeu: começo parado demais (luz pisca já no quadro 8), reflexo duro no vidro durante o salto (inclinação para trás de 7 para 2,5 graus), braços encostando na borda no pouso (descem antes), rastro cinza nos olhos (resto de brilho de 1,5%), noite marrom (luz tingida de violeta claro).
 
-O personagem é de uma marca real: use a técnica, não o desenho.
+O Bit é um personagem do Victor Benazzi, autor da skill: use a técnica, não o desenho.

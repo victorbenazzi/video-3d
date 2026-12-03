@@ -156,4 +156,4 @@ Segue a [especificação Agent Skills](https://agentskills.io/specification). Os
 
 O método vem de um vídeo real feito com este kit e do artigo [Como fazer um vídeo 3D premium com IA, sem IA de vídeo](https://x.com/ogabezim/status/2128277215653552240), de Gabriel Zim.
 
-O robô Bit é da marca Mundo Bit. Use a técnica, não o personagem.
+O robô Bit é um personagem criado por Victor Benazzi para o perfil Mundo Bit. Use a técnica, não o personagem.
